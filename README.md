@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/556fc015-f15f-44e2-b505-970cb8243be7" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/19c71730-01e7-4df2-a8ed-78814060bb72" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -78,6 +80,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/38f17aee-d720-4d4f-af8b-e05dbe488920" />
 
 
 
