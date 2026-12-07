@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040104
+# Name: Guru Prasad D.R.
+# Date: 07/12/2026
 
 
 # AIM:
@@ -67,6 +67,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/29922bae-05f5-4c61-9ea4-ebb5db831270" />
 
 
 
@@ -99,6 +100,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/bc425392-9e84-482a-9bc1-817bb97f7d0d" />
 
 
 
@@ -120,6 +122,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/2f5104f6-1e19-44b6-80a5-fb29552958ab" />
 
 
 
